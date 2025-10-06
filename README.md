@@ -15,7 +15,7 @@ I love clean code, scalable architecture, and creative UI/UX experiences.
 - Building dynamic dashboards with React + API integration
 
 ### 📈 GitHub Stats
-![Ali's GitHub stats](https://github.com/ali-nour-abdo01)
+![Ali's GitHub stats](https://github-readme-stats.vercel.app/api?username=ali-nour-abdo01&show_icons=true&theme=tokyonight)
 
 ### 💬 Connect with Me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/ali-abdo22)  
